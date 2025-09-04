@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    background-color: rgb(196, 222, 247);
+    padding: 50px;
+}
+
+.qr-code-parents{
+    width: 326px;
+    padding: 15px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px #c0c0c0;
+}
+
+.qr-image{
+    padding: 60px;
+    background-color: rgb(21, 137, 253);
+    border-radius: 15px;
+}
+
+.qr-code-parents .qr-image img{
+    max-width: 100%;
+}
+
+.heading-subheading{
+      padding: 15px;
+}
+.heading-subheading h2{
+    padding: 25px 0;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+.heading-subheading p{
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 20px;
+    color: #777;
+    font-weight: 600;
+}
+
+/******** Responsive Start******/
+
+@media only screen and (max-width:480px){
+    .qr-code-parents{
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+}
+
+    .heading-subheading{
+        padding: 10px;
+}
+
+    .heading-subheading h2{
+        font-size: 20px;
+}
+    .heading-subheading p{
+        font-size: 16px;
+}
+
+}
+
